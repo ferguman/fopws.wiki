@@ -8,3 +8,5 @@ It provides the following interfaces:
 - configuration
    - Initial setup (wifi hotspot turn on and off)
    - Cloud service management ([[fop cloud web services|https://github.com/ferguman/fws]], [[mqtt broker|https://github.com/ferguman/mti]])
+
+[[Installation]]

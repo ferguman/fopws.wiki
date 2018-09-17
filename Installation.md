@@ -10,6 +10,7 @@ NOTE: THIS STUFF IS IN DEVELOPMENT. DO NOT USE
 
 # Install Django
 - ```pip install django```
+- You don't necessarily need to install Django admin. - take the stuff below out for the next version of this document.
 - ```django-admin startproject fopdw``` - Create the fopdw web application
    - TBD - I think this is were one would clone git and download the fopdw code
    - Turn on the web interface so you can browse the Django app from outside the machine.

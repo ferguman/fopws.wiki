@@ -22,6 +22,11 @@ NOTE: THIS STUFF IS IN DEVELOPMENT. DO NOT USE
    - ```python manage.py runserver 0.0.0.0:8080``` - Turn the Django server on so you can test access to fopdw
    - Browse to your fopdw using a URL like http://10.0.0.22:8080 where 10.0.0.22 is replaced by your fopdw machine's IP address. You should see something like what is depicted below: ![Django Installation Fresh Install web site](https://github.com/ferguman/docs/blob/master/fopdw/DjangoInstallTest.jpeg)
 
+# Create the "op" Application
+- ```cd ~/fopdw```
+- ```mkdir apps```
+- ```mkdir apps\op```
+- ```python manage.py startapp op apps/op```
 
 
  

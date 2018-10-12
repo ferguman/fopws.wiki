@@ -9,12 +9,10 @@ The software is intended for installation on an internet connected Ubuntu server
    - ```cd ~/fopdw```
    - ```python3 -m venv venv```
 
-
-
 # Install Python Libraries
 
-- ```source ./venv/bin/activate```
-- ```pip install pyscopg2``` - Postgresql driver
+   - ```source ./venv/bin/activate```
+   - ```pip install pyscopg2``` - Postgresql driver
 
 
 

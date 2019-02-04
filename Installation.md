@@ -7,12 +7,16 @@ The software is intended for installation on an internet connected Ubuntu server
 
    - Follow steps 1 and 2 at [How to install nginx on Ubunut 18](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04)
 
-   - Create nginx proxy for fopdw
-      - Create a new file /etc/nginx/sites-available/fopdw. Use this template for your new file and modify to fit your environment.
+   - Create and nginx proxy connection for fopdw:
+      
+      - Create a new file /etc/nginx/sites-available/fopdw. Use this [template](https://github.com/ferguman/fopdw/blob/master/docs/fopd_nginx_file) for your new file and modify to fit your environment.
+      
+      - ```sudo ln -s /etc/nginx/sites-available/fopdw /etc/nginx/sites-enabled/fopdw``` - creates a symbolic link to the file created in the step above. The link is created in the sites-enabled directory which triggers nginx to enable the site.
 
-# Install Gunicorn
+# Install Pre-Requisite Components
 
-
+   - ```sudo apt update```
+   - ```sudo apt install python3-pip python3-dev build-essential libssl-dev libffi-dev python3-setuptools```
 
 
 

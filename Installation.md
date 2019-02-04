@@ -36,7 +36,19 @@ This procedure is based upon the information found [here](https://www.digitaloce
    - ```pip install wheel```
    - ```pip install -r requirements.txt``` 
 
-# 
+# Configure fopdw
+
+## Private Key File
+
+   - ```cp config/private_key_template.py config/private_key.py```
+
+   - Open the private_key.py file and refer to the comments in the source code for instructions on how to populate the various values that are stored in this file.
+
+## Configuration File
+
+   - ```cp config/config_template.py config/config.py
+
+   - Edit the config.py file and refer to the comments in the source code for instructions on how to populate the various configuration values that are stored in this file.
 
 
 

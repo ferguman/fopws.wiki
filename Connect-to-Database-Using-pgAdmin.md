@@ -12,6 +12,8 @@ Now open PgAdmin and create a new server.  Specify the following information on 
 
 ![New Server General Settings](https://github.com/ferguman/fopws/blob/master/docs/New_Server_General.png)
 
+![New Server General V2](https://github.com/ferguman/fopws/blob/0945ecf1b522a8400bae84e1f76c5a1470adfaee/docs/New_Server_General.png)
+
 ![New Server Connection Settings](https://github.com/ferguman/fopws/blob/master/docs/New_Server_Connection.png)
 
 

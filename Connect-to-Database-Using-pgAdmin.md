@@ -10,7 +10,7 @@ Note: These instructions are based upon [[https://www.linode.com/docs/databases/
 
 Now open PgAdmin and create a new server.  Specify the following information on the new server panel:
 
-![](https://github.com/ferguman/fopws/blob/master/docs/NewServerConnection.png)
+![New Server - General Settings](https://github.com/ferguman/fopws/blob/master/docs/NewServerGeneral.png)
 
 
 

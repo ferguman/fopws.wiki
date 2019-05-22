@@ -11,7 +11,7 @@ Assumes that one is using the vue.js CLI to build.  Run the following commands o
 ```git pull``` - This pulls all the newest files into the server.
 
 ```source venv/bin/activate``` - Enter the Python virtual envirnoment. FYI your environement directory name may vary.
-Install any missing Python packages. There is currently know automatic way to do this.
+Install any missing Python packages. There is currently no automatic way to do this.
 
 # Local Install Configuration
 

@@ -7,6 +7,20 @@ The software is intended for installation on an internet connected Ubuntu server
 
    - Follow steps 1 and 2 at [How to install nginx on Ubunut 18](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04)
 
+   - nginx fopws location directives
+
+```
+        location / {
+            root [path to your vue.js distribution];
+            try_files $uri $uri/ /index.html;
+        }
+
+        location /api/ {
+            include proxy_params;
+            proxy_pass http://unix:[path to your Gunicorn proxy file];
+        }
+```
+
 # Install Pre-Requisite Components
 
    - ```sudo apt update```

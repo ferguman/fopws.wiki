@@ -75,7 +75,7 @@ can use this [template](https://github.com/ferguman/fopws/blob/master/docs/gunic
 
 We will configure nginx to proxy the Gunicorn service created in the steps above.
       
-   - Create a new file /etc/nginx/sites-available/fopws. Use this [template](https://github.com/ferguman/fopws/blob/master/docs/fopd_nginx_file) for your new file and modify to fit your environment.
+   - Create a new file /etc/nginx/sites-available/fopws. Use this [template](https://github.com/ferguman/fopws/blob/master/docs/nginx_file) for your new file and modify to fit your environment.
       
    - ```sudo ln -s /etc/nginx/sites-available/fopws /etc/nginx/sites-enabled/fopws``` - creates a symbolic link to the file created in the step above. The link is created in the sites-enabled directory which triggers nginx to enable the site.
 

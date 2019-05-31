@@ -19,7 +19,7 @@ This procedure is based upon the information found [here](https://www.digitaloce
 ## Clone the fopws Code
    - ```git clone https://github.com/ferguman/fopws```
 
-## Create Python 3 Virtual Environment for your local instance of fopdws
+## Create Python 3 Virtual Environment for your local instance of fopws
    - ```sudo apt install python3-venv```
    - ```cd ~/fopws```
    - ```python3 -m venv fopws```
@@ -40,7 +40,7 @@ This procedure is based upon the information found [here](https://www.digitaloce
 
 ## Configuration File
 
-   - ```cp config/config_template.py config/config.py
+   - ```cp config/config_template.py config/config.py```
 
    - Edit the config.py file and refer to the comments in the source code for instructions on how to populate the various configuration values that are stored in this file.
 

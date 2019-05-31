@@ -7,44 +7,30 @@ The software is intended for installation on an internet connected Ubuntu server
 
    - Follow steps 1 and 2 at [How to install nginx on Ubunut 18](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-ubuntu-18-04)
 
-   - nginx fopws location directives
-
-```
-        location / {
-            root [path to your vue.js distribution];
-            try_files $uri $uri/ /index.html;
-        }
-
-        location /api/ {
-            include proxy_params;
-            proxy_pass http://unix:[path to your Gunicorn proxy file];
-        }
-```
-
 # Install Pre-Requisite Components
 
    - ```sudo apt update```
    - ```sudo apt install python3-pip python3-dev build-essential libssl-dev libffi-dev python3-setuptools```
 
-# Install fopdw
+# Install fopws
 
 This procedure is based upon the information found [here](https://www.digitalocean.com/community/tutorials/how-to-serve-flask-applications-with-gunicorn-and-nginx-on-ubuntu-18-04).
 
-## Clone the fopdw Code
-   - ```git clone https://github.com/ferguman/fopdw```
+## Clone the fopws Code
+   - ```git clone https://github.com/ferguman/fopws```
 
-## Create Python 3 Virtual Environment for your local instance of fopdw
+## Create Python 3 Virtual Environment for your local instance of fopdws
    - ```sudo apt install python3-venv```
-   - ```cd ~/fopdw```
-   - ```python3 -m venv fopdw```
+   - ```cd ~/fopws```
+   - ```python3 -m venv fopws```
 
 ## Install Python Libraries
 
-   - ```source ./fopdw/bin/activate```
+   - ```source ./fopws/bin/activate```
    - ```pip install wheel```
    - ```pip install -r requirements.txt``` 
 
-# Configure fopdw
+# Configure fopws
 
 ## Private Key File
 
@@ -60,13 +46,13 @@ This procedure is based upon the information found [here](https://www.digitaloce
 
 ## Test Flask
 
-  - ```python fopdw``` - This will run the Flask application at 0.0.0.0:8081.  Note you can change the port by editing the fopdw.py file.
+  - ```python fopws``` - This will run the Flask application at 0.0.0.0:8081.  Note you can change the port by editing the fopws.py file.
 
 # Configure Gunicorn and nginx
 
 ## Gunicorn
 
-Note: The fopdw code base includes a file named wsgi.py that is inteaded to be the WSGI entry point.  You should modify the file to suite your server environment needs.
+Note: The fopws code base includes a file named wsgi.py that is intended to be the WSGI entry point.  You should modify the file to suite your server environment needs.
 
    -Test your Gunicorn install by running ```gunicorn --bind 0.0.0.0:8081 wsgi:app```.
 
@@ -76,8 +62,8 @@ Note: The fopdw code base includes a file named wsgi.py that is inteaded to be t
 
    -```sudo vim /lib/systemd/system/fopdcw_gunicorn.service``` - create an empty service file.
 
-   -Edit the file created above and configure it to be the service file for the fopdw Gunicorn service. You
-can use this [template](https://github.com/ferguman/fopdw/blob/master/docs/gunicorn_service_file).
+   -Edit the file created above and configure it to be the service file for the fopws Gunicorn service. You
+can use this [template](https://github.com/ferguman/fopws/blob/master/docs/gunicorn_service_file).
 
    -```sudo systemctl start fopdcw_gunicorn.service``` - start the Gunicorn service
 
@@ -89,9 +75,9 @@ can use this [template](https://github.com/ferguman/fopdw/blob/master/docs/gunic
 
 We will configure nginx to proxy the Gunicorn service created in the steps above.
       
-   - Create a new file /etc/nginx/sites-available/fopdw. Use this [template](https://github.com/ferguman/fopdw/blob/master/docs/fopd_nginx_file) for your new file and modify to fit your environment.
+   - Create a new file /etc/nginx/sites-available/fopws. Use this [template](https://github.com/ferguman/fopws/blob/master/docs/fopd_nginx_file) for your new file and modify to fit your environment.
       
-   - ```sudo ln -s /etc/nginx/sites-available/fopdw /etc/nginx/sites-enabled/fopdw``` - creates a symbolic link to the file created in the step above. The link is created in the sites-enabled directory which triggers nginx to enable the site.
+   - ```sudo ln -s /etc/nginx/sites-available/fopws /etc/nginx/sites-enabled/fopws``` - creates a symbolic link to the file created in the step above. The link is created in the sites-enabled directory which triggers nginx to enable the site.
 
    -```sudo nginx -t``` - this command will test the configure file to make sure it looks good to nginx.
 

@@ -82,10 +82,3 @@ We will configure nginx to proxy the Gunicorn service created in the steps above
    -```sudo nginx -t``` - this command will test the configure file to make sure it looks good to nginx.
 
    -```sudo systemctl restart nginx``` - restart nginx to take up the new configuration file.
-
-
-
-
-
-
- 

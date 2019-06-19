@@ -4,3 +4,5 @@ fopws is a Flask based website that exposes the a REST API.  The API is intended
 [[Installation]]
 
 [[Architecture]]
+
+[[API]]

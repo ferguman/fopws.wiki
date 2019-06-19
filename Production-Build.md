@@ -1,6 +1,6 @@
 # Deploy the fopwc Files on the Server
 
-If you are hosting client code on the server (for example you are using fopdwc and wish to store it's code at the same URL that his hosting fopws) then you need to keep the server up to date with the latest client code. This section contains instructions for updating the server with the fopwc client client code.  It can be skipped if it does not apply.
+If you are hosting client code on the server (for example you are using fopwc and wish to store it's code at the same URL that is hosting fopws) then you need to keep the server up to date with the latest client code. This section contains instructions for updating the server with the fopwc code.  It can be skipped if it does not apply.
 
 [[fopwc Deployment|https://github.com/ferguman/fopwc/wiki/Server-Deployment/_edit]]
 

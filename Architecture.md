@@ -4,3 +4,10 @@
 
 - SMS (Twilio)
 
+## Server
+
+- nginx
+- gunicorn
+- Flask
+- Socket.io
+

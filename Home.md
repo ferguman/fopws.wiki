@@ -7,5 +7,5 @@ fopws is a Flask based website that exposes the a REST API.  The API is intended
 
 [[API]]
 
-[[Roadmap]]
-# Add support for web reporting API - This will allow client errors and activity to be monitorable
+# Roadmap
+- Add support for web reporting API - This will allow client errors and activity to be monitorable

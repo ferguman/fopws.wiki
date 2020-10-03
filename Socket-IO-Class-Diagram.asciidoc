@@ -1,11 +1,12 @@
-##########
 Run within Gunicorn using evenlet asyncronous service. The following calls are build the data structure
 documented here.
-   # app = Flask(__name__)
-   # thread = None
+   
+   app = Flask(__name__)
+   
+   thread = None
    socketio.on_namespace(MyNamespace('/test'))
    socketio.run(app, debug=True)
-##########
+
 
       -----------------------      -----------------------
       |   Flask App (app)   |      |   thread            |--------------------------------------|

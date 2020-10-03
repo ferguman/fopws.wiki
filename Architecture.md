@@ -8,5 +8,5 @@
 - nginx
 - gunicorn
 - Flask
-- Socket.io
+ - [[Socket.io]]
 

@@ -2,7 +2,6 @@ Run within Gunicorn using evenlet asyncronous service. The following calls are b
 documented here.
    
    app = Flask(__name__)
-   
    thread = None
    
    socketio.on_namespace(MyNamespace('/test'))

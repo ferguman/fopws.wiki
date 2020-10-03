@@ -13,9 +13,10 @@ Run within Gunicorn using the evenlet asynchronous service. The following calls 
      ----------------------------------------------------------------------   --------------------------------------------
      |   MyNamespace <- Namespace                                         |   |    background_thread                     |
      |      on_my_event(self, message)                                    |   |       socketio_sleep()                   |
-     |      onConnect()                                                   |   |       socketio_emit()                    |
+     |      on_connect()                                                  |   |       socketio_emit()                    |
      |         thread = socketio.start_background_task(background_thread) |   |                                          |
-     ----------------------------------------------------------------------   --------------------------------------------
+     |      ... Add your code to all the other on_ ... event methods      |   --------------------------------------------
+     ----------------------------------------------------------------------
                 ^
                 | (inherits)
      ---------------------------

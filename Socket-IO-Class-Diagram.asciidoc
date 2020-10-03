@@ -6,6 +6,7 @@ documented here.
    socketio.on_namespace(MyNamespace('/test'))
    socketio.run(app, debug=True)
 ##########
+
       -----------------------      -----------------------
       |   Flask App (app)   |      |   thread            |--------------------------------------|
       -----------------------      -----------------------                                      |

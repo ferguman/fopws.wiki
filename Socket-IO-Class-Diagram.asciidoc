@@ -1,5 +1,4 @@
-Run within Gunicorn using evenlet asyncronous service. The following calls are build the data structure
-documented here.
+Run within Gunicorn using the evenlet asynchronous service. The following calls build the data structures documented here.
    
    app = Flask(__name__)
    thread = None

@@ -22,5 +22,3 @@ Run within Gunicorn using the evenlet asynchronous service. The following calls 
      |   Namespace             |
      |   Socket IO Flask class |
      ---------------------------
-
-Socketio.start_background_task(

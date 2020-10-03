@@ -4,7 +4,9 @@ documented here.
    app = Flask(__name__)
    
    thread = None
+   
    socketio.on_namespace(MyNamespace('/test'))
+   
    socketio.run(app, debug=True)
 
 

@@ -12,7 +12,7 @@ Run within Gunicorn using the evenlet asynchronous service. The following calls 
                V                            V                                                   V
      ----------------------------------------------------------------------   --------------------------------------------
      |   MyNamespace <- Namespace                                         |   |    background_thread                     |
-     |      sockeio.run(app, ...)                                         |   |       socketio_sleep()                   |
+     |                                                                    |   |       socketio_sleep()                   |
      |      onConnect()                                                   |   |       socketio_emit()                    |
      |         thread = socketio.start_background_task(background_thread) |   |                                          |
      ----------------------------------------------------------------------   --------------------------------------------

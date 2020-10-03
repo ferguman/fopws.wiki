@@ -1,19 +1,22 @@
- 
+ thread = None
+ socketio.on_namespace(MyNamespace('/test'))
+
       -----------------------      -----------------------
-      |   Flask App (app)   |      |   thread            |
-      -----------------------      -----------------------
-               |                            |
-               V                            V
+      |   Flask App (app)   |      |   thread            |--------------------------------------|
+      -----------------------      -----------------------                                      |
+               |                            |                                                   |
+               V                            V                                                   V
      ----------------------------------------------------------------------   --------------------------------------------
      |   Socket IO (socketio)                                             |   |    background_thread                     |
      |      sockeio.run(app, ...)                                         |   |       socketio_sleep()                   |
      |      onConnect()                                                   |   |       socketio_emit()                    |
      |         thread = socketio.start_background_task(background_thread) |   |                                          |
      ----------------------------------------------------------------------   --------------------------------------------
-
-
------------------------
-|   Background Thread |
------------------------
+                ^
+                |
+     ---------------------------
+     |   Namespace             |
+     |   Socket IO Flask class |
+     ---------------------------
 
 Socketio.start_background_task(
